@@ -1,3 +1,8 @@
+### Video
+https://www.youtube.com/watch?v=Ri9Zmi8Qu6E&feature=youtu.be
+
+### Sources Code
+
 ### Introduction
 
 Create an in class project (ICP 14). This in class project deals with several component integrating together to program a robot to speak. Not only to speak, but to get the weather in our local area and tell me whats the temperature. The component that were needed to accomplish this task were, Choregraphe which is where most of the robot program will be done in using Python. Also needed open weather map along with Choregraphe.
