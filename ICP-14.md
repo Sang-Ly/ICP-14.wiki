@@ -21,6 +21,8 @@ The workflow of our in class project (ICP 14) were straight forward. First, we s
 
 ### Circuit Diagram
 
+![](https://github.com/Sang-Ly/ICP-14/blob/master/1.JPG)
+
 ### Parameter
 
 The parameter we had to include in this in class project were Choregraphe, actual robot, and open weather map to get our temperature data. We used Choregraphe to write our python code and connect to our actual robot via WiFi. We used Python to create a request to the temperature from open weather map.
